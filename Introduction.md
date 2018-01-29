@@ -9,7 +9,7 @@ The front controller is implemented as a [servlet](https://github.com/Quickxo/qu
 Using HTTP GET request method, every URL for a website named for example 
 **Quickxo-Demo** has the following pattern:
 
-- By default, for index.php:
+- By default, for index.jsp:
 
 `http://localhost/Quickxo-Demo/`
 
