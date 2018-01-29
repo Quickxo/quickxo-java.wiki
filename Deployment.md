@@ -9,7 +9,7 @@ project from GitHub
 - Move the  **quickxo-java** to the **webapps** root folder of Tomcat
 - Click on File/Import...
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment.png" width="100">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment.png" width="400">
 
 ***
 
