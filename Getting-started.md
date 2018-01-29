@@ -4,7 +4,7 @@ light is fast !
 
 Quickxo is light, the zip file downloaded from Github weights less 
 than 20 Kb. Once decompressed, you can rename "quickxo-java-master"
-to the quickxo-java and place the resulting folder at 
+to **quickxo-java** and place the resulting folder at 
 the root server directory (webapps for Tomcat).
 
 ***
