@@ -1,4 +1,5 @@
 * [Home](https://github.com/Quickxo/quickxo-java/wiki)
+* [Initial deployment](https://github.com/Quickxo/quickxo-java/Deployment)
 * [Introduction](https://github.com/Quickxo/quickxo-java/wiki/Introduction)
 * [Quickxo folders](https://github.com/Quickxo/quickxo-java/wiki/Quickxo-folders)
 * [Getting started](https://github.com/Quickxo/quickxo-java/wiki/Getting-started)
