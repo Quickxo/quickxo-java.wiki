@@ -1,10 +1,10 @@
 ## Quickxo folder structure ##
 
-Quickxo contains 3 folders: 
+Quickxo contains 2 folders: 
 
 ![Folders](https://github.com/Quickxo/Quickxo-Demo/blob/master/public/images/quickxo-java-folder.png)
 
-- **src/com/quickxo/controllers**: This folder contains the front controller: **Controller.java**
+- **src**: This folder contains the Java package based front controller: **Controller.java**
 There is no need to modify this file except to add a dispatcher as explained earlier. It
 also contains the sub-folder **commands**: This sub-folder contains all the action classes which
 are instantiated by the front controller. Each action class
@@ -27,7 +27,7 @@ related Web page. Commands also contains a sub-folder: **classes**: This
 sub-folder is supposed to contain helper classes that could be used by
 more than one controller, allowing code reuse.
 
-- **src/com/quickxo/models**: Contains another criteria of the MVC design pattern: 
+The src folder also contains the **com.quickxo.models** package: This is another criteria of the MVC design pattern, 
 separation of the database logic. Quickxo rely on Java Database Connectivity (JDBC) API to manage database logic. This folder contains 
 the file **Db.java** which has to be adapted to comply with 
 the local database constraints and parameters. By default, Quickxo
