@@ -49,8 +49,8 @@ to add a new page to the website, the procedure is straightforward
 and takes place in two easy steps. For example, to add the 
 page "hello" to the site:
 
-1. Create a copy of the default home page "homeView.java" in the 
-folder **views** and rename the file in "helloView.php". Then, adapt 
+1. Create a copy of the default home page "homeView.jsp" in the 
+folder **views** and rename the file in "helloView.jsp". Then, adapt 
 the content to match "helloView" instead of "homeView". Its content becomes:
 
 ```
@@ -72,7 +72,7 @@ the content to match "helloView" instead of "homeView". Its content becomes:
 The DOCTYPE of course may be modified at will, i.e for HTML 5: `<!DOCTYPE html>`.
 
 2. Create a copy of the default home controller "HomeCommand.java" in the 
-folder **commands** and rename the file in "HelloCommand.php", with the
+folder **commands** and rename the file in "HelloCommand.java", with the
 first letter uppercase. Then, adapt the content to match "Hello" instead 
  of "Home". Its content becomes:
  
