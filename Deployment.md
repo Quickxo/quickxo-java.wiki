@@ -73,3 +73,52 @@ The deployment is completed.
 
 ## Initial configuration changes ##
 
+Quickxo-java is of course independant of the server: Glassfish, 
+JBoss, Wildfly, Jetty, JOnAS, Blazix will run quickxo-java as well.
+
+The IDE also is optional, Netbeans or IntelliJ IDEA will be good IDE
+for deployment.
+
+Servlet version has been kept low (version 2.4, september 2003) for
+compatibility purpose. It can be upgraded without any problem or 
+also downgraded if a special attention is given to **web.xml** 
+configuration file. 
+
+Quickxo internal structure is also flexible, it is uploaded as a 
+2 folders set:
+
+- **src** folder containing 4 Java packages:
+
+**com.quickxo.controllers**: contains the Front Controller **Controller**
+whose name could enter in conflict with another class. It has been 
+placed in a package to avoid this eventuality.
+
+**com.quickxo.controllers.commands**: all action classes are located in this
+package so that they have their namespace.
+
+**com.quickxo.controllers.commands.classes**: helper classes folder
+
+**com.quickxo.models**: model classes folder
+
+- **views**: contains all the JSP and other image, Javascript and CSS
+resources
+
+This can be modified at will for another folder structure.
+
+no index.jsp: Due to the Front Controller design pattern and its
+associated URL mapping (<url-pattern>/</url-pattern>), no index.jsp
+file is necessary and should be avoided even if it forwards requests
+to the Front Controller. But this can be changed also if necessary.
+
+The Front Controller has been implemented as a servlet instead of a 
+JSP file because it runs faster as JSPs have a transition phase for 
+converting from JSP page to a Servlet file (JSP is compiled into a 
+Java servlet before execution). Also, the controller does not process 
+any HTML directly and does not need JSP flexibility to manipulate 
+Web pages design. However, the controller servlet's code can be moved to
+a JSP file is necessary.
+
+PHP config.php file is replaced by web.xml configuration file and 
+the above business packages structure as allowed by JAVA context.
+
+ 
