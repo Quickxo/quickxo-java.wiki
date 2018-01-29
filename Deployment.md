@@ -58,6 +58,17 @@ The 404 quickxo page is loaded:
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment6.png" width="400">
 
 
+- test again an existing page with the URL: 
+
+**http://localhost:8080/quickxo-java/?command=home**
+
+The deployment is completed.
+
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment7.png" width="500">
+
+
+
 ***
 
 ## Initial configuration changes ##
