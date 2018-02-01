@@ -91,6 +91,8 @@ time, Tomcat starts up
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import14.png" width="400">
 
+***
+
 ## Deployement out of Eclipse ##
 
 The website runs in Eclipse, it can be deployed on the server:
@@ -142,10 +144,7 @@ extracts quickxo-java from its archive file and installs it in webapps folder
 
 The website is up and running !
 
-
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment5.png" width="400">
-
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy9.png" width="500">
 
 - test the error page with a non-existent webpage: 
 
@@ -153,18 +152,15 @@ The website is up and running !
 
 The 404 quickxo page is loaded:
 
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment6.png" width="400">
-
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy10.png" width="400">
 
 - test again an existing page with the URL: 
 
 **http://localhost:8080/quickxo-java/?command=home**
 
-The deployment is completed.
+The deployment is completed
 
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment7.png" width="500">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy11.png" width="500">
 
 
 
