@@ -96,7 +96,7 @@ time, Tomcat starts up
 The website runs in Eclipse, it can be deployed on the server:
 
 - Locate **webapps** deployment folder in Tomcat's installation folder.
-A **Web Archive** (WAR file extention) will be put in it so that Tomcatwill automatically create 
+A **Web Archive** (WAR file extention) will be put in it so that Tomcat will automatically create 
 quickxo-java website folder as a standalone dynamic website running in Tomcat context.
 
 - right-click on **quickxo-java**, select **Export** and click on **WAR file**  
