@@ -231,7 +231,7 @@ a JSP file is necessary.
 
 Quickxo-java is implemented with a SQLite database. This particularity makes
 it immediatly usable. It also justify the use of a dedicated model
-class, **Db.java**. Indeed, Java website often use datasources with context.xml and web.xml to 
+class, **Db.java**. Indeed, Java websites often use datasources with context.xml and web.xml to 
 implement a database functionality. But in the case of SQLite, the path
 cannot be relative for example with Tomcat which considers the root folder as 
 beeing in Catalina's folder, outside of the website's folder. Therefore, the 
