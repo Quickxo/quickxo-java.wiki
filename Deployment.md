@@ -20,13 +20,24 @@ project from GitHub
 
 
 - check **Select root directory**, browse to the **quickxo-java** folder location and click **Finish**
-- the **quickxo-java** is created by Eclipse
+- the **quickxo-java** project is created by Eclipse
 
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment2.png" width="400">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import1.png" width="400">
 
 
-- right-click on **quickxo-java** project and select **Run As** and **1 Run on Server**
+This project raise a lot of errors in Eclipse because of the lack of server. At first, the Java build path 
+needs to be checked in order to confirm that the JRE and the server library are
+in it:
+
+- right-click on quickxo-java and select **Properties**.
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import2.png" width="400">
+
+- select **Java Build Path** on the left and click on the **Order and Export** tab on the right
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import3.png" width="400">
+
 
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment3.png" width="400">
