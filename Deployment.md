@@ -94,8 +94,6 @@ time, Tomcat starts up
 
 The website runs in Eclipse, it can be deployed on the server:
 
-Ar first, Eclipse should be closed to free port 8080.
-
 - Locate **webapps** deployment folder in Tomcat's installation folder.
 A **Web Archive** (WAR file extention) will be put in it so that Tomcat will automatically create 
 quickxo-java website folder as a standalone dynamic website running in Tomcat context.
@@ -116,6 +114,8 @@ quickxo-java website folder as a standalone dynamic website running in Tomcat co
 **Overwrite existing file**. Sources should never be deployed on a production server
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy4.png" width="400">
+
+Now, Eclipse should be closed to free port 8080.
 
 - put the resulting **quickxo-java.war** file in Tomcat's **webapps** folder
 
