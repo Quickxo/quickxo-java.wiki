@@ -57,19 +57,55 @@ the next step if a server is already installed. In this dialog, check **Manually
 - check **Tomcat v9.0 Server** or higher. If it is not already installed, download
 it on **http://tomcat.apache.org/**. This description is based on the 
 binary core 64-bit Windows zip, without Service installer. However,
-the procedure will be almost the same on Linux and/or with a service installer.
+the procedure will be almost the same on Linux and/or with a service installer. Check
+**Always use this server when running the project**
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import7.png" width="400">
 
+- A Tomcat installation directory selection opens up
 
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import8.png" width="400">
 
+- Browse and select Tomcat installation folder on the PC
 
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import9.png" width="400">
 
+- **quickxo-java** must appear as configured on the right pane, otherwise add it
 
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import10.png" width="400">
 
+- the server installation finishes with an error dialog box on start up, which is normal. Just click **OK**
 
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import11.png" width="400">
 
+- The server configured, every error should have disappeared:
 
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import12.png" width="400">
+
+- again, retry right-click on **quickxo-java**, select **Run As** and select **1 Run on Server**. This 
+time, Tomcat starts up 
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import13.png" width="400">
+
+- **quickxo-java** in locally deployed in Eclipse context
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import14.png" width="400">
+
+## Deployement out of Eclipse ##
+
+The website runs in Eclipse, it can be deployed on the server:
+
+- Locate **webapps** deployment folder in Tomcat's installation folder.
+A **Web Archive** (WAR file extention) will be put in it so that Tomcatwill automatically create 
+quickxo-java website folder as a standalone dynamic website running in Tomcat context.
+
+- right-click on **quickxo-java**, select **Export** and click on **WAR file**  
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy1.png" width="400">
+
+- select a destination for the WAR file
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy2.png" width="400">
 
 
 
