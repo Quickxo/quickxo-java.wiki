@@ -162,16 +162,29 @@ The deployment is completed
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy11.png" width="500">
 
-
-
 ***
 
 ## Initial configuration changes ##
 
+Once deployed, quickxo-java structure appears very simple:
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/quickxo-java-deployed1.png" width="400">
+
+Opening WEB-INF folder shows the internal package structure similar 
+to quickxo-php's structure, this is the same implementation.
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/quickxo-java-deployed2.png" width="400">
+
+Fully unfolded, WEB-INF folder shows a minimum complete database-ready MVC website simple structure. Rasy to 
+maintain and allready almost complete. The Java demo-website has almost 
+the same structure
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/quickxo-java-deployed3.png" width="500">
+
 Quickxo-java is of course independant of the server: Glassfish, 
 JBoss, Wildfly, Jetty, JOnAS, Blazix will run quickxo-java as well.
 
-The IDE also is optional, Netbeans or IntelliJ IDEA will be good IDE
+The IDE also is optional, Netbeans or IntelliJ will be good IDE
 for deployment.
 
 Servlet version has been kept low (version 2.4, september 2003) for
@@ -179,7 +192,7 @@ compatibility purpose. It can be upgraded without any problem or
 also downgraded if a special attention is given to **web.xml** 
 configuration file. 
 
-Quickxo internal structure is also flexible, it is uploaded as a 
+Quickxo internal structure in Eclipse is also flexible, it is uploaded as a 
 2 folders set:
 
 - **src** folder containing 4 Java packages:
@@ -201,7 +214,7 @@ resources
 This can be modified at will for another folder structure.
 
 no index.jsp: Due to the Front Controller design pattern and its
-associated URL mapping (<url-pattern>/</url-pattern>), no index.jsp
+associated URL mapping (url-pattern /), no index.jsp
 file is necessary and should be avoided even if it forwards requests
 to the Front Controller. But this can be changed also if necessary.
 
@@ -213,7 +226,6 @@ any HTML directly and does not need JSP flexibility to manipulate
 Web pages design. However, the controller servlet's code can be moved to
 a JSP file is necessary.
 
-PHP config.php file is replaced by web.xml configuration file and 
-the above business packages structure as allowed by JAVA context.
+
 
  
