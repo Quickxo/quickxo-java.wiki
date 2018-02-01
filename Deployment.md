@@ -45,7 +45,7 @@ in it:
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import4.png" width="400">
 
 - without server, a server selection dialog opens otherwise go to
-next step if a server is already installed. In this dialog, check **Manually define a new server** radio-button.
+the next step if a server is already installed. In this dialog, check **Manually define a new server** radio-button.
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import5.png" width="400">
 
