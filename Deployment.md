@@ -225,6 +225,22 @@ any HTML directly and does not need JSP flexibility to manipulate
 Web pages design. However, the controller servlet's code can be moved to
 a JSP file is necessary.
 
+***
 
+## SQLite database ##
+
+Quickxo-java is implemented with a SQLite database. This particularity makes
+it immediatly usable. It also justify the use of a dedicated model
+class, **Db.java**. Indeed, Java website often use datasources with context.xml and web.xml to 
+implement a database functionality. But in the case of SQLite, the path
+cannot be relative for example with Tomcat which considers the root folder as 
+beeing in Catalina's folder, outside of the website's folder. Therefore, the 
+website cannot rely totally on the server's root folder name and 
+ an absolute path is necessary, which depends on the server and cannot
+be stored in xml files. The model class Db.java can compute this absolute 
+path at runtime independently of the server specificities.
+
+The SQLite library is stored in WEB-INF/db folder and can be used without
+constraint. However, datasources can also be use in parralel, or even ORMs (Object-Relational Mapping)
 
  
