@@ -175,9 +175,8 @@ to quickxo-php's structure, this is the same implementation.
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/quickxo-java-deployed2.png" width="400">
 
-Fully unfolded, WEB-INF folder shows a minimum complete database-ready MVC website simple structure. Rasy to 
-maintain and allready almost complete. The Java demo-website has almost 
-the same structure
+Fully unfolded, WEB-INF folder shows a minimum complete database-ready MVC website with a very simple structure. Easy to 
+maintain and allready almost complete. The Java much more complete demo-website has almost the same initial structure
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/quickxo-java-deployed3.png" width="500">
 
