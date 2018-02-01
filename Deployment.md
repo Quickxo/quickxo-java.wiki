@@ -30,7 +30,7 @@ This project raises a lot of errors in Eclipse because of the lack of server. At
 needs to be checked in order to confirm that the JRE and the server library are
 in it:
 
-- right-click on quickxo-java and select **Properties**.
+- right-click on **quickxo-java** and select **Properties**.
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import2.png" width="400">
 
@@ -38,9 +38,43 @@ in it:
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import3.png" width="400">
 
+- both JRE and server library need to be checked, the server will be unbound at this step. Click on **Apply and Close**.
+
+- right-click on **quickxo-java** and select **Run As** and select **1 Run on Server**
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import4.png" width="400">
+
+- without server, a server selection dialog opens otherwise go to
+next step if a server is already installed. In this dialog, check **Manually define a new server** radio-button.
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import5.png" width="400">
+
+- unfold the **Apache** entry of the top of the server list
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import6.png" width="400">
 
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment3.png" width="400">
+- check **Tomcat v9.0 Server** or higher. If it is not already installed, download
+it on **http://tomcat.apache.org/**. This description is based on the 
+binary core 64-bit Windows zip, without Service installer. However,
+the procedure will be almost the same on Linux and/or with a service installer.
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import7.png" width="400">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 - quickxo-java runs in Eclipse
