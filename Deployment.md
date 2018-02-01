@@ -95,7 +95,7 @@ time, Tomcat starts up
 
 The website runs in Eclipse, it can be deployed on the server:
 
-**Ar first, close Eclipse to free port 8080 for Tomcat**
+Ar first, Eclipse should be closed to free port 8080.
 
 - Locate **webapps** deployment folder in Tomcat's installation folder.
 A **Web Archive** (WAR file extention) will be put in it so that Tomcat will automatically create 
