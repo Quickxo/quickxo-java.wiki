@@ -26,7 +26,7 @@ project from GitHub
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import1.png" width="400">
 
 
-This project raise a lot of errors in Eclipse because of the lack of server. At first, the Java build path 
+This project raises a lot of errors in Eclipse because of the lack of server. At first, the Java build path 
 needs to be checked in order to confirm that the JRE and the server library are
 in it:
 
