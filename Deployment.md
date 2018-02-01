@@ -9,22 +9,19 @@ project from GitHub
 - Move the  **quickxo-java** project out of the **Eclipse Workspace** folder if it is there (mandatory)
 - Click on File/Import...
 
-
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment.png" width="400">
-
 
 - Select **Existing project into Workspace**
 
-
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment1.png" width="400">
 
+- check **Select root directory**, browse to the **quickxo-java** folder location, check **Copy projects into workspace** and click **Finish**
 
-- check **Select root directory**, browse to the **quickxo-java** folder location and click **Finish**
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import0.png" width="400">
+
 - the **quickxo-java** project is created by Eclipse
 
-
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import1.png" width="400">
-
 
 This project raises a lot of errors in Eclipse because of the lack of server. At first, the Java build path 
 needs to be checked in order to confirm that the JRE and the server library are
