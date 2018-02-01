@@ -40,7 +40,7 @@ in it:
 
 - both JRE and server library need to be checked, the server will be unbound at this step. Click on **Apply and Close**.
 
-- right-click on **quickxo-java** and select **Run As** and select **1 Run on Server**
+- right-click on **quickxo-java**, select **Run As** and select **1 Run on Server**
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import4.png" width="400">
 
