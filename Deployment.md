@@ -159,6 +159,8 @@ The deployment is completed
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy11.png" width="500">
 
+- double-click on **shutdown.bat** to close Tomcat
+
 ***
 
 ## Initial configuration changes ##
