@@ -20,7 +20,7 @@ code to validate SQLite configuration.
 
 - **quickxo-java** in locally deployed in Eclipse context
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import14.png" width="400">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import14.png" width="600">
 
 ***
 
