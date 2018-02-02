@@ -205,7 +205,7 @@ placed in a package to avoid this eventuality.
 **com.quickxo.controllers.commands**: all action classes are located in this
 package so that they have their namespace.
 
-**com.quickxo.controllers.commands.classes**: helper classes folder
+**com.quickxo.controllers.commands.classes**: helper classes and Java beans folder
 
 **com.quickxo.models**: model classes folder
 
