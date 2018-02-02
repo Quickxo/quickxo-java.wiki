@@ -9,83 +9,14 @@ described below:
 
 - Rename quickxo-java-master to **quickxo-java** after unzip of the downloaded 
 project from GitHub 
-- Move the  **quickxo-java** project out of the **Eclipse Workspace** folder if it is there (mandatory)
-- Click on File/Import...
+- Import it in Eclipse (File/Import...)
+- Configure a server, preferably Tomcat
+- Select **Run As** and select **1 Run on Server**
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment.png" width="400">
-
-- Select **Existing project into Workspace**
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment1.png" width="400">
-
-- check **Select root directory**, browse to the **quickxo-java** folder location, check **Copy projects into workspace** and click **Finish**
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import0.png" width="400">
-
-- the **quickxo-java** project is created by Eclipse
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import1.png" width="400">
-
-This project raises a lot of errors in Eclipse because of the lack of server. At first, the Java build path 
-needs to be checked in order to confirm that the JRE and the server library are
-in it:
-
-- right-click on **quickxo-java** and select **Properties**.
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import2.png" width="400">
-
-- select **Java Build Path** on the left and click on the **Order and Export** tab on the right
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import3.png" width="400">
-
-- both JRE and server library need to be checked, the server will be unbound at this step. Click on **Apply and Close**.
-
-- right-click on **quickxo-java**, select **Run As** and select **1 Run on Server**
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import4.png" width="400">
-
-- without server, a server selection dialog opens otherwise go to
-the next step if a server is already installed. In this dialog, check **Manually define a new server** radio-button.
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import5.png" width="400">
-
-- unfold the **Apache** entry of the top of the server list
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import6.png" width="400">
-
-
-- check **Tomcat v9.0 Server** or higher. If it is not already installed, download
-it on **http://tomcat.apache.org/**. This description is based on the 
-binary core 64-bit Windows zip, without Service installer. However,
-the procedure will be almost the same on Linux and/or with a service installer. Check
-**Always use this server when running the project**
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import7.png" width="400">
-
-- A Tomcat installation directory selection opens up
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import8.png" width="400">
-
-- Browse and select Tomcat installation folder on the PC
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import9.png" width="400">
-
-- **quickxo-java** must appear as configured on the right pane, otherwise add it
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import10.png" width="400">
-
-- the server installation finishes with an error dialog box on start up, which is normal. Just click **OK**
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import11.png" width="400">
-
-- The server configured, every error should have disappeared:
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import12.png" width="400">
-
-- again, retry right-click on **quickxo-java**, select **Run As** and select **1 Run on Server**. This 
-time, Tomcat starts up 
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import13.png" width="400">
+Compared to quickxo-php, quickxo-java is shipped with a fully functionnal SQLite3 database
+**Northwind.db** and SQLite JDBC Driver store in **WEB-INF/lib** folder. Northwind database 
+is located in **WEB-INF/db**. The default home page also contains some
+code to validate SQLite configuration. 
 
 - **quickxo-java** in locally deployed in Eclipse context
 
@@ -105,40 +36,17 @@ quickxo-java website folder as a standalone dynamic website running in Tomcat co
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy1.png" width="400">
 
-- select a destination for the WAR file
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy2.png" width="400">
-
-- choose desktop for example
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy3.png" width="400">
-
-- check **Export source files** to see quickxo internal organisation and 
-**Overwrite existing file**. Sources should never be deployed on a production server
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy4.png" width="400">
-
-Now, Eclipse should be closed to free port 8080.
+Eclipse should be closed to free port 8080.
 
 - put the resulting **quickxo-java.war** file in Tomcat's **webapps** folder
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy5.png" width="300">
 
-- it's time now to make Tomcat deploy the website: locate Tomcat **bin**
+- make Tomcat deploy the website: locate Tomcat **bin**
 binaries folder and the two following batch files: **startup.bat** and **shutdown.bat**:
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy6.png" width="400">
-
 - double-click on **startup.bat** and wait a couple of seconds: Tomcat starts up, 
 extracts quickxo-java from its archive file and installs it in webapps folder
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy8.png" width="400"> 
- 
-**quickxo-java** folder appears right after. The website is fully deployed on the server
-
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy7.png" width="400">
-
-- it's time now to test the website: Open a Web browser and type in the URL 
+- test the website: Open a Web browser and type in the URL 
 
 **http://localhost:8080/quickxo-java/**
 
@@ -241,12 +149,4 @@ website cannot rely totally on the server's root folder name and
  an absolute path is necessary, which depends on the server and cannot
 be stored in xml files. The model class Db.java can compute this absolute 
 path at runtime independently of the server specificities.
-
-The SQLite library is stored in WEB-INF/db folder and can be used without
-constraint. However, datasources can also be use in parralel, or even ORMs (Object-Relational Mapping)
-
-Compared to Quickxo-php, Quickxo-java comes with a fonctional SQLite database: Northwind.db. This
-is to check the database correct operating which is much more 
-tricky to set than with Quickxo-php which can rely on SQLite availability
-by default on Apache server for example. 
  

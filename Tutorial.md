@@ -8,7 +8,8 @@ described below:
 
 - Rename quickxo-java-master to **quickxo-java** after unzip of the downloaded 
 project from GitHub 
-- Move the  **quickxo-java** project out of the **Eclipse Workspace** folder if it is there (mandatory)
+- Move the  **quickxo-java** project out of the **Eclipse Workspace** folder or out of
+Tomcat's **webapps** folder if it is there (mandatory)
 - Click on File/Import...
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deployment.png" width="400">
