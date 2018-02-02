@@ -1,5 +1,8 @@
 ## Initial deployement right after download from GitHub ##
 
+A much more detailled tutorial for Java EE, Tomcat and Eclipse 
+beginners is available **[here](https://github.com/Quickxo/quickxo-java/wiki/Tutorial)**
+
 quickxo-java is uploaded as an Eclipse (Oxygene 2) Dynamic Web Project with 
 apache-tomcat-9.0.2. It can easily be imported in Eclipse after download as 
 described below:
