@@ -68,7 +68,7 @@ The 404 quickxo page is loaded:
 
 The deployment is completed
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy11.png" width="500">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy11.png" width="600">
 
 - double-click on **shutdown.bat** to close Tomcat
 
