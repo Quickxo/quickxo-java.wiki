@@ -52,7 +52,7 @@ extracts quickxo-java from its archive file and installs it in webapps folder
 
 The website is up and running !
 
-<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy9.png" width="500">
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/deploy9.png" width="600">
 
 - test the error page with a non-existent webpage: 
 
