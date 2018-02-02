@@ -14,7 +14,7 @@ project from GitHub
 - Select **Run As** and select **1 Run on Server**
 
 Compared to quickxo-php, quickxo-java is shipped with a fully functionnal SQLite3 database
-**Northwind.db** and SQLite JDBC Driver store in **WEB-INF/lib** folder. Northwind database 
+**Northwind.db** and **SQLite** JDBC Driver store in **WEB-INF/lib** folder. Northwind database 
 is located in **WEB-INF/db**. The default home page also contains some
 code to validate SQLite configuration. 
 
