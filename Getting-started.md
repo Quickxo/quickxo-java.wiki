@@ -4,7 +4,7 @@ light is fast !
 
 Quickxo is light, the zip file downloaded from Github weights less 
 than 20 Kb without SQLite driver and database. Once decompressed, you can rename "quickxo-java-master"
-to **quickxo-java**, import it in Eclipse, export it as a WAR file and place the resulting folder at 
+to **quickxo-java**, import it in Eclipse, export it as a WAR file and place it at 
 the root server directory (webapps for Tomcat).
 
 ***
