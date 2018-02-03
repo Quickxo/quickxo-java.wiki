@@ -1,4 +1,4 @@
-## Initial deployement right after download from GitHub ##
+## Initial deployment from GitHub's repository ##
 
 **This tutorial is for Java EE, Tomcat and Eclipse beginners**
 
@@ -93,7 +93,7 @@ time, Tomcat starts up
 
 ***
 
-## Deployement out of Eclipse ##
+## Deployment out of Eclipse ##
 
 The website runs in Eclipse, it can be deployed on the server:
 

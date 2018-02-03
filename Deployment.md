@@ -1,4 +1,4 @@
-## Initial deployement right after download from GitHub ##
+## Initial deployment from the repository##
 
 A much more detailled tutorial for Java EE, Tomcat and Eclipse 
 beginners is available **[here](https://github.com/Quickxo/quickxo-java/wiki/Tutorial)**.
@@ -24,7 +24,7 @@ code to validate SQLite configuration.
 
 ***
 
-## Deployement out of Eclipse ##
+## Deployment out of Eclipse ##
 
 The website runs in Eclipse, it can be deployed on the server:
 
