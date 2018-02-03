@@ -1,4 +1,4 @@
-## Initial deployment from GitHub's repository ##
+## Deployment from GitHub's repository ##
 
 **This tutorial is for Java EE, Tomcat and Eclipse beginners**
 
