@@ -9,7 +9,7 @@ described below:
 
 - Rename quickxo-java-master to **quickxo-java** after unzip of the downloaded 
 project from GitHub 
-- Import it in Eclipse (File/Import...)
+- Import it in Eclipse (File/Import/Existing Projects into Workspace...)
 - Configure a server, preferably Tomcat
 - Select **Run As** and select **1 Run on Server**
 
