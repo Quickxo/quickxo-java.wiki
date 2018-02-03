@@ -1,6 +1,6 @@
 ## Deployment from the repository ##
 
-A much more detailled tutorial for Java EE, Tomcat and Eclipse 
+A much more detailled Quickxo-java deployment tutorial for Java EE, Tomcat and Eclipse 
 beginners is available **[here](https://github.com/Quickxo/quickxo-java/wiki/Tutorial)**.
 
 quickxo-java is uploaded as an Eclipse (Oxygene 2) Dynamic Web Project with 
