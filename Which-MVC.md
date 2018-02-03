@@ -162,8 +162,9 @@ However, thanks to the Front Controller design pattern, and because it
 is a very simplified implementation, Quickxo views are purely passive, hence 
 it is also a variation of the **MVP - passive view** design pattern.  
 
-Quickxo doesn’t implement any interface, but considering abstract classes
-and interfaces as both inheritance mechanisms, the notion of contract is present. 
+Quickxo uses the Command interface which provides the class 
+implementing it with the contract clause "execute" whereby all the business 
+logic of the bound view will be gathered. 
 
 ***
 
