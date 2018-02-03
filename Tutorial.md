@@ -245,7 +245,7 @@ path at runtime independently of the server specificities.
 The SQLite library is stored in WEB-INF/db folder and can be used without
 constraint. However, datasources can also be use in parralel, or even ORMs (Object-Relational Mapping)
 
-Compared to Quickxo-php, Quickxo-java comes with a fonctional SQLite database: Northwind.db. This
+Compared to Quickxo-php, Quickxo-java comes with a filled and functional SQLite database: Northwind.db. This
 is to check the database correct operating which is much more 
 tricky to set than with Quickxo-php which can rely on SQLite availability
 by default on Apache server for example. 
