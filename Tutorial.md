@@ -40,6 +40,11 @@ in it:
 
 - both JRE and server library need to be checked, the server will be unbound at this step. Click on **Apply and Close**.
 
+- Right-click on the project, **Refactor**, **Rename** if you want another name
+than quickxo-java otherwise go to the next step
+
+<img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import15.png" width="500">
+
 - right-click on **quickxo-java**, select **Run As** and select **1 Run on Server**
 
 <img src="https://github.com/Quickxo/quickxo-php-demo/blob/master/public/images/import4.png" width="400">

@@ -10,6 +10,8 @@ described below:
 - Rename quickxo-java-master to **quickxo-java** after unzip of the downloaded 
 project from GitHub 
 - Import it in Eclipse (File/Import/Existing Projects into Workspace...)
+- Right-click on the project, **Refactor**, **Rename** if you want another name
+than quickxo-java
 - Configure a server, preferably Tomcat
 - Select **Run As** and select **1 Run on Server**
 
