@@ -28,7 +28,7 @@ will not bookmark the considered page.
 
 ***
 
-## Dispatcher and Action Factory##
+## Dispatcher and Action Factory ##
 
 Of course, it remains possible to request specific Web pages 
 outside of this general pattern (for Ajax calls for example). 
