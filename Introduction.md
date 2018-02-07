@@ -44,7 +44,7 @@ This dispatcher should then be implemented in the servlet **Controller**.
 At the same time, it could be an opportunity to implement an action factory. This  
 "Factory Method" design pattern could replace most of the code of the **run** method in 
 the Controller class used to instanciate the action class. It could be an abstract class
-with a single static method "createAction" returning instanciated action class related to 
+with a single static method "createAction" returning the instanciated action class related to 
 the "command" parameter. 
 
 ***
