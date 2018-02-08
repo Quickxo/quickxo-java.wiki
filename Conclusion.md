@@ -77,13 +77,13 @@ to be loaded.
 
 This light version is also powered by MySQL (SQLite not allowed). 
 
-The is the PHP version (JAVA not allowed) but the implementation is exactly teh same:
+The is the PHP version (JAVA not allowed) but the implementation is exactly the same:
 
-**Front Controller at index.jsp level** 
+- **Front Controller at index.jsp level** 
 
-**Model2 and Passive views MVC**
+- **Model2 and Passive views MVC**
 
-**Same action classes and folder structure**
+- **Same action classes and folder structure**
 
 Quickxo is implemented in the exact same way with languages as different as JAVA and PHP ! A developer
 switching from JAVA to PHP context will not see any difference between
