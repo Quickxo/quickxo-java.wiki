@@ -67,7 +67,7 @@ A small website is available to get a working example of Quickxo
 on Github, it uses a fully operational Sqlite database.
 Some parts of this demo website also use **curl** and **soap**.
 
-[Test the demo !](https://github.com/Quickxo/Quickxo-Demo)
+[Test the demo !](https://github.com/Quickxo/quickxo-java-demo)
 
 A live version of the demo website is also available but without Webservices 
 because of Web hosting service limitations not allowing cURL and SOAP PHP extensions
@@ -75,4 +75,16 @@ to be loaded.
 
 [Check the demo !](http://quickxo.free.fr/)
 
-This light version is also powered by MySQL (SQLite not allowed).
+This light version is also powered by MySQL (SQLite not allowed). 
+
+The is the PHP version (JAVA not allowed) but the implementation is exactly teh same:
+
+**Front Controller at index.jsp level** 
+
+**Model2 and Passive views MVC**
+
+**Same action classes and folder structure**
+
+Quickxo is implemented in the exact same way with languages as different as JAVA and PHP ! A developer
+switching from JAVA to PHP context will not see any difference between
+each environment, which is really valuable.
