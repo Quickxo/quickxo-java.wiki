@@ -113,22 +113,17 @@ Thats all !
 
 ## Additional information ##
 
-PDO is the default API for database connection. It bring robustness 
-and safety to Quickxo. However, it is easy to switch to another API
- by modification of the static function getInstance of the class Db (file Db.php)
- 
-The first file included by the front contoller is **Config.php**. It is
-a convenient place to store parameters changing from one website to 
-another (folder location, certificate, ...)
+Servers like Tomcat allow to configure DataSource 
+in Tomcat Container with a JNDI (Java Naming and Directory Interface) Context. For example, connection pool in a web application deployed in a servlet container. 
+Most of the popular servlet containers provide built-in support for DataSource through Resource configuration and JNDI context. This helps using DataSource connection 
+pool with just few lines of configuration. Apache Tomcat provide three ways to configure DataSource in JNDI context.
 
-The controller includes the view. This means that if session cookies
-are used, they should be declared at the very beginning of each 
-controller. For our example, HelloCommand should begin with:
+**Application context.xml** – a context.xml file in META-INF directory. 
 
-```
-<?php
-session_name('nameOfTheSession');
-session_start();
-...
-```
+**Server context.xml** – This file is located in apache-tomcat/conf directory. 
+
+**server.xml and context.xml** – there is a need to define a ResourceLink from 
+context.xml file of server or application specific. 
+
+These datasource do not rely on the Db class to connect to the database.
 
