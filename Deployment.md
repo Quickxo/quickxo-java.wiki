@@ -125,7 +125,7 @@ resources
 This can be modified at will for another folder structure.
 
 no index.jsp: Due to the Front Controller design pattern and its
-associated URL mapping (url-pattern /), no index.jsp
+associated URL mapping (url-pattern>/index.jsp<), no index.jsp
 file is necessary and should be avoided even if it forwards requests
 to the Front Controller. But this can be changed also if necessary.
 
