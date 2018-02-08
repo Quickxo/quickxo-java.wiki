@@ -12,10 +12,12 @@ the root server directory (webapps for Tomcat).
 ## Database configuration ##
 
 Quickxo uses JDBC and the SQLiteJDBC package. 
-By default, Quickxo is configured to connect to a Sqlite database named **dbName**. 
-When typing the URL `http://localhost/WebsiteName`, a blank "dbName" file will be created 
-automatically (the sqlite database) in the **models** folder if a database is required 
-and a full MVC website will be up and running !
+By default, Quickxo is configured to connect to a Sqlite database named **Northwind.db** 
+stored in the **WEB-INF/db** folder. 
+Database are often implemented as datasources in Java EE, so the user has to
+configure it before running the website. 
+When typing the URL `http://localhost/WebsiteName`, the **Db** class will compute the website absolute path
+on the server and open a connection with Northwind.db. A full MVC website will be up and running !
 
 To set your own database parameters, open the file **Db.java** in the 
 **src/com/quickxo/models** folder. The **getInstance** function needs to be edited
@@ -23,23 +25,15 @@ according to your database parameters.
 
 ```
 public static function getInstance() {
-
-
-
-
-
-
-
-
-
+...
+	instance = DriverManager.getConnection("jdbc:mysql://hostname:port/dbname","username", "password");
+...
 
 }
 ```
 
-Edit the line `self::$instance = new PDO('sqlite:dbName');` according to the new
-parameters. For example with a MySQL database, the new line is
-
-`self::$instance = new PDO("mysql:host=$servername;dbname=myDB", $username, $password);`
+The MySQL JDBC driver (mysql-connector-java-{version}-bin.jar) should be put at the same place tahn the SQLite one, in 
+the **WEB-INF/db** folder. 
 
 ***
 
