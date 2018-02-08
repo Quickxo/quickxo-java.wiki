@@ -125,5 +125,5 @@ pool with just few lines of configuration. Apache Tomcat provide three ways to c
 **server.xml and context.xml** – there is a need to define a ResourceLink from 
 context.xml file of server or application specific. 
 
-These datasource do not rely on the Db class to connect to the database.
+These datasources do not rely then on the Db class to connect to the database.
 
